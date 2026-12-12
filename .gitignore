@@ -1,0 +1,6 @@
+# Private or third-party knowledge sources
+skills/instructions/references/
+skills/instructions/lookup/knowledge-index.json
+*.zip
+.env
+.env.*
