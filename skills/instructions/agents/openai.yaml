@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Can you review this resume for ATS optimization?
+  display_name: ResuMate
+  short_description: AI-powered resume review and ATS-oriented optimization assistant.
