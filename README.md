@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/gpt-icon.png" alt="ResuMate logo" width="128" height="128">
+</p>
+
 # ResuMate — AI-Powered ATS CV Generator
 
 **Turn an existing CV into a targeted, ATS-friendly application — without inventing experience.**
@@ -95,6 +99,8 @@ resumate-ats-cv-generator/
 ├── README.md
 ├── LICENSE
 ├── plugin.json
+├── assets/
+│   └── gpt-icon.png
 ├── .gitignore
 └── skills/
     └── instructions/

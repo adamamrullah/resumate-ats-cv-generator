@@ -1,16 +1,30 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "author": {"name": "Adam Amrullah"},
+  "author": {
+    "name": "Adam Amrullah"
+  },
   "description": "AI-powered resume review and ATS-oriented optimization assistant.",
-  "extensions": {"com.openai": {"interface": {
-    "capabilities": ["skills"],
-    "category": "Productivity",
-    "defaultPrompt": ["Can you review this resume for ATS optimization?", "How can I tailor this resume to this job description?", "What skills or keywords am I missing?"],
-    "developerName": "Adam Amrullah",
-    "displayName": "ResuMate",
-    "longDescription": "AI-powered resume review and ATS-oriented optimization assistant.",
-    "shortDescription": "AI-powered resume review and ATS-oriented optimization assistant."
-  }}},
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Can you review this resume for ATS optimization?",
+          "How can I tailor this resume to this job description?",
+          "What skills or keywords am I missing?"
+        ],
+        "developerName": "Adam Amrullah",
+        "displayName": "ResuMate",
+        "longDescription": "AI-powered resume review and ATS-oriented optimization assistant.",
+        "shortDescription": "AI-powered resume review and ATS-oriented optimization assistant.",
+        "logo": "./assets/gpt-icon.png",
+        "composerIcon": "./assets/gpt-icon.png"
+      }
+    }
+  },
   "name": "gpt-67eb43583db1ccca747b59d6f18cd2a3",
   "version": "0.14.1+bundle.5aa94ec2ea825baf51532b65dc756d0d"
 }
